@@ -1,3 +1,5 @@
+# export PYTHONPATH="/home/keiran/git/advent-of-code/2026"
+
 # ANSI Escape Codes
 RED = "\033[91m"
 GREEN = "\033[92m"
@@ -27,3 +29,18 @@ def storeData(data):
             dataList.append(line.strip())
 
     return dataList
+
+
+def storeDataSplit(data):
+    dataList = []
+
+    with open(data) as file:
+        for line in file:
+            for value in line:
+                dataList.append(value.strip())
+
+    return dataList
+
+
+def stringToArray(string):
+    return list(string)
