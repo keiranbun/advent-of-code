@@ -31,6 +31,13 @@ def storeData(data):
     return dataList
 
 
+def storeArrayData(data):
+    with open(data) as file:
+        grid = [list(line.strip()) for line in file]
+
+        return grid
+
+
 def storeDataSplit(data):
     dataList = []
 
