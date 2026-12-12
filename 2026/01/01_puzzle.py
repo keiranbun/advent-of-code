@@ -1,10 +1,10 @@
 from advent_of_code import printQuestion, storeData
 
-testFile = "./data/01_test_data.txt"
-inputFile = "./data/01_puzzle_input.txt"
+exampleFile = "./data/example.txt"
+puzzleFile = "./data/puzzle.txt"
 
 printQuestion("01")
-test = storeData(inputFile)
+test = storeData(puzzleFile)
 
 value_dict = {}
 for value in test:

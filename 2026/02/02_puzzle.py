@@ -1,13 +1,13 @@
 from advent_of_code import printQuestion, storeDataSplit, stringToArray
 
-testFile = "./data/02_test_data.txt"
-inputFile = "./data/02_puzzle_input.txt"
+exampleFile = "./data/example.txt"
+puzzleFile = "./data/puzzle.txt"
 
 printQuestion("02")
 
 
 def exampleQuestion():
-    data = storeDataSplit(testFile)
+    data = storeDataSplit(exampleFile)
     del data[-1]
     waypoints = stringToArray("oygbvr")
 
@@ -32,7 +32,7 @@ def exampleQuestion():
 
 
 def partOne():
-    data = storeDataSplit(inputFile)
+    data = storeDataSplit(puzzleFile)
     del data[-1]
     waypoints = stringToArray("oygbvr")
 
@@ -57,7 +57,7 @@ def partOne():
 
 
 def partTwo():
-    data = storeDataSplit(inputFile)
+    data = storeDataSplit(puzzleFile)
     del data[-1]
 
     r = []
