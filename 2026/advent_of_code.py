@@ -31,6 +31,23 @@ def storeData(data):
     return dataList
 
 
+def splitDataLine(data):
+    dataList = []
+
+    with open(data) as file:
+        for line in file:
+            dataList.append(line.strip())
+
+    data = dataList[0]
+
+    removeLeftBracket = data.replace("[", "")
+    removeRightBracket = removeLeftBracket.replace("]", "")
+
+    data = removeRightBracket
+
+    return data.split()
+
+
 def storeDataAsList(data):
     dataList = []
 
